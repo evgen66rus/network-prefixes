@@ -426,10 +426,11 @@
 /ipv6 route add dst-address="2607:99c0:a00::/40" gateway=wg2 comment="src:railway"
 /ipv6 route add dst-address="2607:99c0:c00::/40" gateway=wg2 comment="src:railway"
 
-# --- openai (2) ---
+# --- openai (3) ---
 /ip route remove [/ip route find where comment="src:openai"]
 /ipv6 route remove [/ipv6 route find where comment="src:openai"]
-/ip route add dst-address="48.101.196.0/23" gateway=wg2 comment="src:openai"
+/ip route add dst-address="48.101.196.0/22" gateway=wg2 comment="src:openai"
+/ip route add dst-address="48.101.200.0/23" gateway=wg2 comment="src:openai"
 /ip route add dst-address="199.47.142.0/23" gateway=wg2 comment="src:openai"
 
 # --- anthropic (3) ---
@@ -538,14 +539,14 @@
 # --- hashicorp (3) ---
 /ip route remove [/ip route find where comment="src:hashicorp"]
 /ipv6 route remove [/ipv6 route find where comment="src:hashicorp"]
-/ip route add dst-address="66.33.60.194/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="66.33.60.193/32" gateway=wg2 comment="src:hashicorp"
 /ip route add dst-address="76.76.21.21/32" gateway=wg2 comment="src:hashicorp"
-/ip route add dst-address="76.76.21.93/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="76.76.21.241/32" gateway=wg2 comment="src:hashicorp"
 
 # --- griddynamics (4) ---
 /ip route remove [/ip route find where comment="src:griddynamics"]
 /ipv6 route remove [/ipv6 route find where comment="src:griddynamics"]
-/ip route add dst-address="3.169.173.14/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="3.169.173.49/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="3.169.173.68/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="3.169.173.121/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="18.65.25.24/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="18.65.25.53/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="18.65.25.105/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="18.65.25.114/32" gateway=wg2 comment="src:griddynamics"
