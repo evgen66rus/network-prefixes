@@ -216,7 +216,7 @@
 /ipv6 route add dst-address="2a03:5640:4000::/34" gateway=wg2 comment="src:netflix"
 /ipv6 route add dst-address="2a03:5640:8000::/33" gateway=wg2 comment="src:netflix"
 
-# --- youtube_google (143) ---
+# --- youtube_google (144) ---
 /ip route remove [/ip route find where comment="src:youtube_google"]
 /ipv6 route remove [/ipv6 route find where comment="src:youtube_google"]
 /ip route add dst-address="8.8.4.0/24" gateway=wg2 comment="src:youtube_google"
@@ -266,6 +266,7 @@
 /ip route add dst-address="66.22.228.0/23" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="66.102.0.0/20" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="66.249.64.0/19" gateway=wg2 comment="src:youtube_google"
+/ip route add dst-address="69.1.208.0/21" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="70.32.128.0/19" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="72.14.192.0/18" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="74.114.24.0/21" gateway=wg2 comment="src:youtube_google"
@@ -391,7 +392,7 @@
 /ipv6 route add dst-address="2a05:f500:40::/46" gateway=wg2 comment="src:linkedin"
 /ipv6 route add dst-address="2a05:f506::/48" gateway=wg2 comment="src:linkedin"
 
-# --- tiktok (16) ---
+# --- tiktok (17) ---
 /ip route remove [/ip route find where comment="src:tiktok"]
 /ipv6 route remove [/ipv6 route find where comment="src:tiktok"]
 /ip route add dst-address="71.18.247.0/24" gateway=wg2 comment="src:tiktok"
@@ -403,6 +404,7 @@
 /ip route add dst-address="101.45.200.0/23" gateway=wg2 comment="src:tiktok"
 /ip route add dst-address="101.45.203.0/24" gateway=wg2 comment="src:tiktok"
 /ip route add dst-address="101.45.204.0/22" gateway=wg2 comment="src:tiktok"
+/ip route add dst-address="101.45.210.0/24" gateway=wg2 comment="src:tiktok"
 /ip route add dst-address="101.45.248.0/22" gateway=wg2 comment="src:tiktok"
 /ip route add dst-address="103.136.220.0/23" gateway=wg2 comment="src:tiktok"
 /ip route add dst-address="103.136.223.0/24" gateway=wg2 comment="src:tiktok"
@@ -539,14 +541,14 @@
 # --- hashicorp (3) ---
 /ip route remove [/ip route find where comment="src:hashicorp"]
 /ipv6 route remove [/ipv6 route find where comment="src:hashicorp"]
-/ip route add dst-address="66.33.60.193/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="66.33.60.34/32" gateway=wg2 comment="src:hashicorp"
 /ip route add dst-address="76.76.21.21/32" gateway=wg2 comment="src:hashicorp"
-/ip route add dst-address="76.76.21.241/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="76.76.21.164/32" gateway=wg2 comment="src:hashicorp"
 
 # --- griddynamics (4) ---
 /ip route remove [/ip route find where comment="src:griddynamics"]
 /ipv6 route remove [/ipv6 route find where comment="src:griddynamics"]
-/ip route add dst-address="18.65.25.24/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="18.65.25.53/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="18.65.25.105/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="18.65.25.114/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.84/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.88/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.92/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.118/32" gateway=wg2 comment="src:griddynamics"
