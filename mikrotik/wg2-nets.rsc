@@ -3,7 +3,7 @@
 # Полностью пересобирает статические маршруты через gateway=wg2 по comment=src:<service>.
 # data/domains.txt сюда не входит (нужен FQDN, а не CIDR) — см. mikrotik/README.md.
 
-# --- meta (124) ---
+# --- meta (125) ---
 /ip route remove [/ip route find where comment="src:meta"]
 /ipv6 route remove [/ipv6 route find where comment="src:meta"]
 /ip route add dst-address="31.13.24.0/21" gateway=wg2 comment="src:meta"
@@ -128,6 +128,7 @@
 /ipv6 route add dst-address="2c0f:ef78:5::/48" gateway=wg2 comment="src:meta"
 /ipv6 route add dst-address="2c0f:ef78:9::/48" gateway=wg2 comment="src:meta"
 /ipv6 route add dst-address="2c0f:ef78:c::/47" gateway=wg2 comment="src:meta"
+/ipv6 route add dst-address="2c0f:ef78:e::/48" gateway=wg2 comment="src:meta"
 /ipv6 route add dst-address="2c0f:ef78:10::/47" gateway=wg2 comment="src:meta"
 /ipv6 route add dst-address="2c0f:ef78:12::/48" gateway=wg2 comment="src:meta"
 
@@ -297,7 +298,7 @@
 /ip route add dst-address="136.22.186.0/24" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="136.23.0.0/18" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="136.121.4.0/24" gateway=wg2 comment="src:youtube_google"
-/ip route add dst-address="136.121.32.0/21" gateway=wg2 comment="src:youtube_google"
+/ip route add dst-address="136.121.32.0/22" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="142.250.0.0/15" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="152.65.208.0/22" gateway=wg2 comment="src:youtube_google"
 /ip route add dst-address="152.65.214.0/23" gateway=wg2 comment="src:youtube_google"
@@ -429,11 +430,12 @@
 /ipv6 route add dst-address="2607:99c0:a00::/40" gateway=wg2 comment="src:railway"
 /ipv6 route add dst-address="2607:99c0:c00::/40" gateway=wg2 comment="src:railway"
 
-# --- openai (3) ---
+# --- openai (4) ---
 /ip route remove [/ip route find where comment="src:openai"]
 /ipv6 route remove [/ipv6 route find where comment="src:openai"]
 /ip route add dst-address="48.101.196.0/22" gateway=wg2 comment="src:openai"
 /ip route add dst-address="48.101.200.0/23" gateway=wg2 comment="src:openai"
+/ip route add dst-address="48.101.204.0/23" gateway=wg2 comment="src:openai"
 /ip route add dst-address="199.47.142.0/23" gateway=wg2 comment="src:openai"
 
 # --- anthropic (3) ---
@@ -542,14 +544,14 @@
 # --- hashicorp (3) ---
 /ip route remove [/ip route find where comment="src:hashicorp"]
 /ipv6 route remove [/ipv6 route find where comment="src:hashicorp"]
-/ip route add dst-address="66.33.60.193/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="66.33.60.194/32" gateway=wg2 comment="src:hashicorp"
 /ip route add dst-address="76.76.21.21/32" gateway=wg2 comment="src:hashicorp"
-/ip route add dst-address="76.76.21.241/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="76.76.21.93/32" gateway=wg2 comment="src:hashicorp"
 
 # --- griddynamics (4) ---
 /ip route remove [/ip route find where comment="src:griddynamics"]
 /ipv6 route remove [/ipv6 route find where comment="src:griddynamics"]
-/ip route add dst-address="3.169.173.14/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="3.169.173.49/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="3.169.173.68/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="3.169.173.121/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.84/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.88/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.92/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.246.118/32" gateway=wg2 comment="src:griddynamics"
