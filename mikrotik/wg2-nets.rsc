@@ -549,10 +549,14 @@
 /ip route add dst-address="76.76.21.21/32" gateway=wg2 comment="src:hashicorp"
 /ip route add dst-address="76.76.21.123/32" gateway=wg2 comment="src:hashicorp"
 
-# --- griddynamics (4) ---
+# --- griddynamics (8) ---
 /ip route remove [/ip route find where comment="src:griddynamics"]
 /ipv6 route remove [/ipv6 route find where comment="src:griddynamics"]
-/ip route add dst-address="18.67.76.9/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="18.67.76.38/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="18.67.76.54/32" gateway=wg2 comment="src:griddynamics"
-/ip route add dst-address="18.67.76.117/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="3.169.173.14/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="3.169.173.49/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="3.169.173.68/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="3.169.173.121/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.94.27/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.94.34/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.94.58/32" gateway=wg2 comment="src:griddynamics"
+/ip route add dst-address="108.138.94.117/32" gateway=wg2 comment="src:griddynamics"
