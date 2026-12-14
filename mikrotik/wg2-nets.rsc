@@ -527,10 +527,10 @@
 # --- atakdomain (4) ---
 /ip route remove [/ip route find where comment="src:atakdomain"]
 /ipv6 route remove [/ipv6 route find where comment="src:atakdomain"]
-/ip route add dst-address="104.21.42.49/32" gateway=wg2 comment="src:atakdomain"
-/ip route add dst-address="172.67.200.193/32" gateway=wg2 comment="src:atakdomain"
-/ipv6 route add dst-address="2606:4700:3033::ac43:c8c1/128" gateway=wg2 comment="src:atakdomain"
-/ipv6 route add dst-address="2606:4700:3035::6815:2a31/128" gateway=wg2 comment="src:atakdomain"
+/ip route add dst-address="104.21.16.1/32" gateway=wg2 comment="src:atakdomain"
+/ip route add dst-address="104.21.32.1/32" gateway=wg2 comment="src:atakdomain"
+/ipv6 route add dst-address="2606:4700:3030::6815:1001/128" gateway=wg2 comment="src:atakdomain"
+/ipv6 route add dst-address="2606:4700:3030::6815:2001/128" gateway=wg2 comment="src:atakdomain"
 
 # --- teletype (6) ---
 /ip route remove [/ip route find where comment="src:teletype"]
@@ -545,9 +545,9 @@
 # --- hashicorp (3) ---
 /ip route remove [/ip route find where comment="src:hashicorp"]
 /ipv6 route remove [/ipv6 route find where comment="src:hashicorp"]
-/ip route add dst-address="66.33.60.193/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="66.33.60.67/32" gateway=wg2 comment="src:hashicorp"
 /ip route add dst-address="76.76.21.21/32" gateway=wg2 comment="src:hashicorp"
-/ip route add dst-address="76.76.21.241/32" gateway=wg2 comment="src:hashicorp"
+/ip route add dst-address="76.76.21.98/32" gateway=wg2 comment="src:hashicorp"
 
 # --- griddynamics (4) ---
 /ip route remove [/ip route find where comment="src:griddynamics"]
